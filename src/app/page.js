@@ -29,7 +29,7 @@ const stages = [
   {
     question: "Will you be my Valentine? 💖",
     gif: "/jump-bear.gif",
-    noText: "What about a date at restaurant from ghumi ghumi option on bike ?",
+    noText: "What about a date at restaurant from ghumi ghumi option ?",
   },
   {
     question: "Will you be my Valentine? 💖",
@@ -54,7 +54,7 @@ const stages = [
   {
     question: "Will you be my Valentine? 💖",
     gif: "/sad-bear.gif",
-    noText: "Ok now you're talking to vikas's ghost",
+    noText: "Ok now you're talking to Dhvani",
   },
   {
     question: "Will you be my Valentine? 💖",
